@@ -1,0 +1,7 @@
+.env
+*credencial*.json
+estado.db*
+bot.log*
+__pycache__/
+.pytest_cache/
+.venv/
